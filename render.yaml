@@ -3,7 +3,7 @@ services:
     name: jalgo-api
     runtime: docker
     rootDir: backend
-    dockerfilePath: ../infrastructure/backend.Dockerfile
+    dockerfilePath: Dockerfile
     plan: free
     region: singapore
     healthCheckPath: /health
