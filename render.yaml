@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: jalgo-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ../infrastructure/backend.Dockerfile
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: jalgo-db
+          property: connectionString
+
+databases:
+  - name: jalgo-db
+    plan: free
+    region: singapore
+    databaseName: jalgo
+    user: jalgo

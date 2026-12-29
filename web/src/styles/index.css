@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --jalgo-navy: #082e59;
+  --jalgo-blue: #1677ff;
+  --jalgo-cyan: #38bdf8;
+  --jalgo-bg: #f4f8fc;
+  --jalgo-text: #172b4d;
+}
+
+html, body {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Premium readable glassmorphism surfaces */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(22, 119, 255, 0.12);
+  box-shadow: 0 10px 30px -12px rgba(8, 46, 89, 0.12);
+}
+
+.dark .glass-panel {
+  background: rgba(11, 31, 58, 0.82);
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.45);
+}
+
+.hero-gradient {
+  background:
+    radial-gradient(900px 420px at 85% 15%, rgba(56, 189, 248, 0.28), transparent 60%),
+    radial-gradient(700px 420px at 10% 80%, rgba(22, 119, 255, 0.24), transparent 60%),
+    linear-gradient(135deg, #062142 0%, #082e59 48%, #0e4a8c 100%);
+}
+
+.bg-water-mesh {
+  background:
+    radial-gradient(600px 360px at 90% 0%, rgba(56, 189, 248, 0.14), transparent 60%),
+    radial-gradient(500px 320px at 0% 100%, rgba(22, 119, 255, 0.08), transparent 60%),
+    #f4f8fc;
+}
+
+.dark .bg-water-mesh {
+  background:
+    radial-gradient(600px 360px at 90% 0%, rgba(56, 189, 248, 0.12), transparent 60%),
+    radial-gradient(500px 320px at 0% 100%, rgba(22, 119, 255, 0.10), transparent 60%),
+    #051427;
+}

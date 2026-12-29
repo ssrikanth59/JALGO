@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="jalgoDrop" x1="12" y1="6" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#1677FF"/>
+      <stop offset="100%" stop-color="#082E59"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#082E59"/>
+  <path d="M32 10C32 10 14 29.5 14 40.5C14 50.165 22.059 56 32 56C41.941 56 50 50.165 50 40.5C50 29.5 32 10 32 10Z" fill="url(#jalgoDrop)"/>
+  <path d="M24 39.5C24 44.5 27.6 48 32.2 48" stroke="#E0F2FE" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M29 31L36 37L29 43" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

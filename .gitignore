@@ -1,0 +1,30 @@
+# Secrets & environment files
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.db
+*.db-shm
+*.db-wal
+backend/uploads/
+
+# Node / Expo / Android builds
+node_modules/
+.expo/
+dist/
+web-build/
+android/app/build/
+android/.gradle/
+release/*.log
+release/*.apk
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
