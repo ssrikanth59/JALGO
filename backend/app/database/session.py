@@ -10,15 +10,22 @@ class Base(DeclarativeBase):
     pass
 
 
+def _normalize_db_url(url: str) -> str:
+    if url.startswith("postgres://"):
+        return "postgresql://" + url[len("postgres://"):]
+    return url
+
+
 def _build_engine():
+    db_url = _normalize_db_url(settings.DATABASE_URL)
     connect_args = {}
     kwargs = {"pool_pre_ping": True}
-    if settings.is_sqlite:
+    if db_url.startswith("sqlite"):
         connect_args = {"check_same_thread": False}
     else:
         kwargs["pool_size"] = 10
         kwargs["max_overflow"] = 20
-    return create_engine(settings.DATABASE_URL, connect_args=connect_args, **kwargs)
+    return create_engine(db_url, connect_args=connect_args, **kwargs)
 
 
 engine = _build_engine()
